@@ -514,6 +514,177 @@
             font-weight: 600;
         }
 
+        /* Hobby Grade Section */
+        .hobby {
+            background: linear-gradient(180deg, var(--mint-light) 0%, var(--bg-light) 100%);
+        }
+
+        .hobby-tabs {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 40px;
+        }
+
+        .hobby-tab {
+            font-family: inherit;
+            font-size: 0.95rem;
+            font-weight: 500;
+            padding: 10px 20px;
+            border-radius: 50px;
+            border: 2px solid var(--brand-cyan);
+            background: var(--white);
+            color: var(--brand-blue);
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .hobby-tab:hover,
+        .hobby-tab.active {
+            background: var(--brand-gradient);
+            color: var(--white);
+            border-color: transparent;
+        }
+
+        .hobby-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+            gap: 25px;
+        }
+
+        .hobby-card {
+            background: var(--white);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .hobby-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .hobby-card[hidden] {
+            display: none;
+        }
+
+        .hobby-more-wrap {
+            text-align: center;
+            margin-top: 35px;
+        }
+
+        .hobby-more {
+            font-family: inherit;
+            font-size: 1rem;
+            font-weight: 600;
+            padding: 12px 32px;
+            border: none;
+            border-radius: 50px;
+            background: var(--brand-gradient);
+            color: var(--white);
+            box-shadow: var(--shadow-brand);
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .hobby-more:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .hobby-more[hidden] {
+            display: none;
+        }
+
+        .hobby-img {
+            aspect-ratio: 1 / 1;
+            background: var(--white);
+            overflow: hidden;
+        }
+
+        .hobby-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            transition: var(--transition);
+        }
+
+        .hobby-card:hover .hobby-img img {
+            transform: scale(1.05);
+        }
+
+        .hobby-info {
+            padding: 18px 20px 20px;
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+            border-top: 1px solid var(--mint);
+        }
+
+        .hobby-brand {
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: var(--brand-cyan);
+            margin-bottom: 6px;
+        }
+
+        .hobby-info h3 {
+            font-size: 1.05rem;
+            line-height: 1.35;
+            color: var(--text-dark);
+            margin-bottom: 8px;
+        }
+
+        .hobby-info p {
+            font-size: 0.9rem;
+            color: var(--text-light);
+            margin-bottom: 16px;
+            flex: 1;
+        }
+
+        .hobby-ask {
+            display: inline-block;
+            text-align: center;
+            padding: 9px 14px;
+            border-radius: 50px;
+            background: #25D366;
+            color: var(--white);
+            font-size: 0.9rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .hobby-ask:hover {
+            background: #1ebe57;
+        }
+
+        @media (max-width: 480px) {
+            .hobby-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 12px;
+            }
+            .hobby-info {
+                padding: 12px;
+            }
+            .hobby-info h3 {
+                font-size: 0.9rem;
+            }
+            .hobby-info p {
+                font-size: 0.8rem;
+            }
+            .hobby-tab {
+                padding: 8px 14px;
+                font-size: 0.85rem;
+            }
+        }
+
         /* Franchise Section */
         .franchise {
             background: linear-gradient(135deg, var(--mint-light) 0%, var(--peach-light) 100%);
@@ -867,6 +1038,108 @@
             font-size: 1.5rem;
         }
 
+        /* City grouping */
+        .city-pills {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            margin: -20px 0 50px;
+        }
+
+        .city-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 22px;
+            border-radius: 50px;
+            background: var(--white);
+            border: 2px solid var(--brand-cyan);
+            color: var(--brand-blue);
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .city-pill span {
+            font-size: 0.85rem;
+            color: var(--text-light);
+        }
+
+        .city-pill:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .city-group {
+            scroll-margin-top: 100px;
+        }
+
+        .city-heading {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 25px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid var(--mint);
+        }
+
+        .city-heading h3 {
+            font-size: 1.6rem;
+            color: var(--brand-blue);
+            margin: 0;
+        }
+
+        .city-count {
+            white-space: nowrap;
+            padding: 4px 14px;
+            border-radius: 50px;
+            background: var(--brand-gradient);
+            color: var(--white);
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        .stores-single {
+            grid-template-columns: 1fr;
+        }
+
+        .new-badge {
+            margin-left: auto;
+            padding: 4px 12px;
+            border-radius: 50px;
+            background: var(--white);
+            color: var(--brand-blue);
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            white-space: nowrap;
+        }
+
+        .store-featured .featured-body {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+        }
+
+        .store-featured .store-map-info {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+        }
+
+        @media (max-width: 1024px) {
+            .store-featured .featured-body {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .city-heading h3 {
+                font-size: 1.3rem;
+            }
+        }
+
         .map-container {
             position: relative;
             width: 100%;
@@ -911,6 +1184,80 @@
             font-family: 'Poppins', sans-serif;
             transition: var(--transition);
             box-shadow: var(--shadow);
+        }
+
+        .store-phone .ph {
+            white-space: nowrap;
+        }
+
+        .store-phone a {
+            color: var(--brand-blue);
+            font-weight: 600;
+            white-space: nowrap;
+        }
+
+        .share-row {
+            margin-top: 20px;
+            padding-top: 16px;
+            border-top: 1px dashed var(--mint);
+            width: 100%;
+        }
+
+        .share-label {
+            display: block;
+            margin-bottom: 8px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--text-light);
+        }
+
+        .share-btns {
+            display: flex;
+            gap: 8px;
+        }
+
+        .share-btns .share-btn {
+            flex: 1 1 0;
+            min-width: 0;
+        }
+
+        .share-btn {
+            font-family: inherit;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-align: center;
+            white-space: nowrap;
+            padding: 8px 10px;
+            border-radius: 50px;
+            border: 2px solid var(--brand-cyan);
+            background: var(--white);
+            color: var(--brand-blue);
+            cursor: pointer;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .share-btn:hover {
+            background: var(--mint-light);
+        }
+
+        .share-btn.share-wa {
+            border-color: #25D366;
+            background: #25D366;
+            color: var(--white);
+        }
+
+        .share-btn.share-wa:hover {
+            background: #1ebe57;
+        }
+
+        .share-btn.copied {
+            border-color: #25D366;
+            color: #1a9e4b;
+        }
+
+        .share-btn[hidden] {
+            display: none;
         }
 
         .map-directions-btn:hover {
@@ -1256,6 +1603,7 @@
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#products">Products</a></li>
+                <li><a href="#hobby">Hobby RC</a></li>
                 <li><a href="#locations">Locations</a></li>
                 <li><a href="#franchise">Franchise</a></li>
                 <li><a href="#contact">Contact</a></li>
@@ -1413,21 +1761,531 @@
         </div>
     </section>
 
+    <!-- Hobby Grade Section -->
+    <section id="hobby" class="hobby">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Hobby Grade RC</h2>
+                <p>High-speed RC cars, rock crawlers, F1 replicas, construction vehicles and drones – for young racers and grown-up hobbyists</p>
+            </div>
+            <div class="hobby-tabs" role="tablist">
+                <button type="button" class="hobby-tab active" data-filter="all">All</button>
+                <button type="button" class="hobby-tab" data-filter="mjx">MJX Hyper Go</button>
+                <button type="button" class="hobby-tab" data-filter="hb">HB Toys</button>
+                <button type="button" class="hobby-tab" data-filter="jjrc">JJRC</button>
+                <button type="button" class="hobby-tab" data-filter="f1">F1 Collection</button>
+                <button type="button" class="hobby-tab" data-filter="construction">Construction (Huina)</button>
+                <button type="button" class="hobby-tab" data-filter="drones">Drones &amp; More</button>
+            </div>
+            <div class="hobby-grid">
+                <div class="hobby-card" data-cat="mjx">
+                    <div class="hobby-img"><img src="images/hobby/mjx-hypergo-18208.webp" alt="MJX Hyper Go 18208" loading="lazy" width="600" height="600"></div>
+                    <div class="hobby-info">
+                        <span class="hobby-brand">MJX Hyper Go</span>
+                        <h3>MJX Hyper Go 18208</h3>
+                        <p>1:18 · 4WD Brushed · 30 km/h</p>
+                        <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20MJX%20Hyper%20Go%2018208%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="hobby-card" data-cat="mjx">
+                    <div class="hobby-img"><img src="images/hobby/mjx-hypergo-14208.webp" alt="MJX Hyper Go 14208" loading="lazy" width="600" height="600"></div>
+                    <div class="hobby-info">
+                        <span class="hobby-brand">MJX Hyper Go</span>
+                        <h3>MJX Hyper Go 14208</h3>
+                        <p>1:14 · 4WD Brushless · 41 km/h</p>
+                        <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20MJX%20Hyper%20Go%2014208%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="hobby-card" data-cat="mjx">
+                    <div class="hobby-img"><img src="images/hobby/mjx-hypergo-16212.webp" alt="MJX Hyper Go 16212" loading="lazy" width="600" height="600"></div>
+                    <div class="hobby-info">
+                        <span class="hobby-brand">MJX Hyper Go</span>
+                        <h3>MJX Hyper Go 16212</h3>
+                        <p>1:16 · 4WD Brushless · 45 km/h</p>
+                        <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20MJX%20Hyper%20Go%2016212%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="hobby-card" data-cat="mjx">
+                    <div class="hobby-img"><img src="images/hobby/mjx-hypergo-16213.webp" alt="MJX Hyper Go 16213" loading="lazy" width="600" height="600"></div>
+                    <div class="hobby-info">
+                        <span class="hobby-brand">MJX Hyper Go</span>
+                        <h3>MJX Hyper Go 16213</h3>
+                        <p>1:16 · Brushless · 45 km/h · 2 body shells</p>
+                        <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20MJX%20Hyper%20Go%2016213%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="hobby-card" data-cat="mjx">
+                    <div class="hobby-img"><img src="images/hobby/mjx-hypergo-16218.webp" alt="MJX Hyper Go 16218 Monster Truck" loading="lazy" width="600" height="600"></div>
+                    <div class="hobby-info">
+                        <span class="hobby-brand">MJX Hyper Go</span>
+                        <h3>MJX Hyper Go 16218 Monster Truck</h3>
+                        <p>1:16 · 4WD Brushless · 45 km/h</p>
+                        <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20MJX%20Hyper%20Go%2016218%20Monster%20Truck%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="hobby-card" data-cat="mjx">
+                    <div class="hobby-img"><img src="images/hobby/mjx-hypergo-20208.webp" alt="MJX Hyper Go 20208" loading="lazy" width="600" height="600"></div>
+                    <div class="hobby-info">
+                        <span class="hobby-brand">MJX Hyper Go</span>
+                        <h3>MJX Hyper Go 20208</h3>
+                        <p>1:20 · 4WD Brushless · 39 km/h</p>
+                        <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20MJX%20Hyper%20Go%2020208%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="hobby-card" data-cat="mjx">
+                    <div class="hobby-img"><img src="images/hobby/mjx-h12p-bronco.webp" alt="MJX H12P Ford Bronco Baja 1000" loading="lazy" width="600" height="600"></div>
+                    <div class="hobby-info">
+                        <span class="hobby-brand">MJX Hyper Go</span>
+                        <h3>MJX H12P Ford Bronco Baja 1000</h3>
+                        <p>1:12 · 4WD Brushless · Short Course</p>
+                        <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20MJX%20H12P%20Ford%20Bronco%20Baja%201000%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="hobby-card" data-cat="mjx">
+                    <div class="hobby-img"><img src="images/hobby/mjx-hypergo-43308-yaris.webp" alt="MJX Hyper Go 43308 Toyota GR Yaris Rally1" loading="lazy" width="600" height="600"></div>
+                    <div class="hobby-info">
+                        <span class="hobby-brand">MJX Hyper Go</span>
+                        <h3>MJX Hyper Go 43308 Toyota GR Yaris Rally1</h3>
+                        <p>1:43 · Mini Rally · RTR</p>
+                        <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20MJX%20Hyper%20Go%2043308%20Toyota%20GR%20Yaris%20Rally1%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="hobby-card" data-cat="mjx">
+                    <div class="hobby-img"><img src="images/hobby/mjx-hypergo-10306-mustang.webp" alt="MJX Hyper Go 10306 Mustang GT500" loading="lazy" width="600" height="600"></div>
+                    <div class="hobby-info">
+                        <span class="hobby-brand">MJX Hyper Go</span>
+                        <h3>MJX Hyper Go 10306 Mustang GT500</h3>
+                        <p>1:10 · 4WD Brushless · Rally</p>
+                        <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20MJX%20Hyper%20Go%2010306%20Mustang%20GT500%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="hobby-card" data-cat="mjx">
+                    <div class="hobby-img"><img src="images/hobby/mjx-h8p-bronco.webp" alt="MJX H8P Ford Bronco Baja 1000" loading="lazy" width="600" height="600"></div>
+                    <div class="hobby-info">
+                        <span class="hobby-brand">MJX Hyper Go</span>
+                        <h3>MJX H8P Ford Bronco Baja 1000</h3>
+                        <p>1:8 · 4WD Brushless · Off-Road Climber</p>
+                        <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20MJX%20H8P%20Ford%20Bronco%20Baja%201000%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="hobby-card" data-cat="mjx">
+                    <div class="hobby-img"><img src="images/hobby/mjx-hypergo-10304.webp" alt="MJX Hyper Go 10304 Rally Drift" loading="lazy" width="600" height="600"></div>
+                    <div class="hobby-info">
+                        <span class="hobby-brand">MJX Hyper Go</span>
+                        <h3>MJX Hyper Go 10304 Rally Drift</h3>
+                        <p>1:10 · 4WD Brushless · Rally / Drift</p>
+                        <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20MJX%20Hyper%20Go%2010304%20Rally%20Drift%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="hobby-card" data-cat="mjx">
+                    <div class="hobby-img"><img src="images/hobby/mjx-h12y-titanium.webp" alt="MJX H12Y Titanium" loading="lazy" width="600" height="600"></div>
+                    <div class="hobby-info">
+                        <span class="hobby-brand">MJX Hyper Go</span>
+                        <h3>MJX H12Y Titanium</h3>
+                        <p>1:12 · 4WD Brushless · RTR</p>
+                        <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20MJX%20H12Y%20Titanium%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="hobby-card" data-cat="mjx">
+                    <div class="hobby-img"><img src="images/hobby/mjx-hypergo-14302-lancia.webp" alt="MJX Hyper Go 14302 Lancia" loading="lazy" width="600" height="600"></div>
+                    <div class="hobby-info">
+                        <span class="hobby-brand">MJX Hyper Go</span>
+                        <h3>MJX Hyper Go 14302 Lancia</h3>
+                        <p>1:14 · 4WD Brushless · Drift</p>
+                        <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20MJX%20Hyper%20Go%2014302%20Lancia%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="hobby-card" data-cat="mjx">
+                    <div class="hobby-img"><img src="images/hobby/mjx-hypergo-14304-polo.webp" alt="MJX Hyper Go 14304 VW Polo R WRC" loading="lazy" width="600" height="600"></div>
+                    <div class="hobby-info">
+                        <span class="hobby-brand">MJX Hyper Go</span>
+                        <h3>MJX Hyper Go 14304 VW Polo R WRC</h3>
+                        <p>1:14 · Brushless · 67 km/h</p>
+                        <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20MJX%20Hyper%20Go%2014304%20VW%20Polo%20R%20WRC%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="hobby-card" data-cat="mjx">
+                    <div class="hobby-img"><img src="images/hobby/mjx-hypergo-7303dc-c3.webp" alt="MJX Hyper Go 7303DC Citroën C3 WRC" loading="lazy" width="600" height="600"></div>
+                    <div class="hobby-info">
+                        <span class="hobby-brand">MJX Hyper Go</span>
+                        <h3>MJX Hyper Go 7303DC Citroën C3 WRC</h3>
+                        <p>1:7 · 4WD Brushless · 70 km/h</p>
+                        <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20MJX%20Hyper%20Go%207303DC%20Citro%C3%ABn%20C3%20WRC%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="hobby-card" data-cat="mjx">
+                    <div class="hobby-img"><img src="images/hobby/mjx-hypergo-7304-polo.webp" alt="MJX Hyper Go 7304 VW Polo R WRC" loading="lazy" width="600" height="600"></div>
+                    <div class="hobby-info">
+                        <span class="hobby-brand">MJX Hyper Go</span>
+                        <h3>MJX Hyper Go 7304 VW Polo R WRC</h3>
+                        <p>1:7 · 4WD Brushless · Drift</p>
+                        <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20MJX%20Hyper%20Go%207304%20VW%20Polo%20R%20WRC%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="hobby-card" data-cat="mjx">
+                    <div class="hobby-img"><img src="images/hobby/mjx-h18p-bronco.webp" alt="MJX H18P Ford Bronco Crawler" loading="lazy" width="600" height="600"></div>
+                    <div class="hobby-info">
+                        <span class="hobby-brand">MJX Hyper Go</span>
+                        <h3>MJX H18P Ford Bronco Crawler</h3>
+                        <p>1:18 · 4WD · Crawler · RTR</p>
+                        <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20MJX%20H18P%20Ford%20Bronco%20Crawler%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="hobby-card" data-cat="mjx">
+                    <div class="hobby-img"><img src="images/hobby/mjx-h8e-crawler.webp" alt="MJX H8E Pro Crawler" loading="lazy" width="600" height="600"></div>
+                    <div class="hobby-info">
+                        <span class="hobby-brand">MJX Hyper Go</span>
+                        <h3>MJX H8E Pro Crawler</h3>
+                        <p>1:8 · 4WD Brushless · Diff Lock · 2-Speed</p>
+                        <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20MJX%20H8E%20Pro%20Crawler%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="hobby-card" data-cat="hb">
+                    <div class="hobby-img"><img src="images/hobby/hb-r1601-bronco.webp" alt="HB Toys R1601/02/03 Bronco Style" loading="lazy" width="600" height="600"></div>
+                    <div class="hobby-info">
+                        <span class="hobby-brand">HB Toys</span>
+                        <h3>HB Toys R1601/02/03 Bronco Style</h3>
+                        <p>1:16 · 4WD · Rock Crawler</p>
+                        <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20HB%20Toys%20R1601/02/03%20Bronco%20Style%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="hobby-card" data-cat="hb">
+                    <div class="hobby-img"><img src="images/hobby/hb-r1604-rubicon.webp" alt="HB Toys R1604/05/06 Rubicon Style" loading="lazy" width="600" height="600"></div>
+                    <div class="hobby-info">
+                        <span class="hobby-brand">HB Toys</span>
+                        <h3>HB Toys R1604/05/06 Rubicon Style</h3>
+                        <p>1:16 · 4WD · Rock Crawler</p>
+                        <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20HB%20Toys%20R1604/05/06%20Rubicon%20Style%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="hobby-card" data-cat="hb">
+                    <div class="hobby-img"><img src="images/hobby/hb-zp1010-crawler.webp" alt="HB Toys ZP1010 Rock Crawler" loading="lazy" width="600" height="600"></div>
+                    <div class="hobby-info">
+                        <span class="hobby-brand">HB Toys</span>
+                        <h3>HB Toys ZP1010 Rock Crawler</h3>
+                        <p>1:10 · 4WD · Off-Road · RTR</p>
+                        <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20HB%20Toys%20ZP1010%20Rock%20Crawler%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="hobby-card" data-cat="hb">
+                    <div class="hobby-img"><img src="images/hobby/hb-zp1006-offroad.webp" alt="HB Toys ZP1006 Off-Road Car" loading="lazy" width="600" height="600"></div>
+                    <div class="hobby-info">
+                        <span class="hobby-brand">HB Toys</span>
+                        <h3>HB Toys ZP1006 Off-Road Car</h3>
+                        <p>1:10 · 4WD · Off-Road</p>
+                        <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20HB%20Toys%20ZP1006%20Off-Road%20Car%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="hobby-card" data-cat="hb">
+                    <div class="hobby-img"><img src="images/hobby/hb-r1203-hoonitruck.webp" alt="HB Toys R1203/R1204 Hoonitruck" loading="lazy" width="600" height="600"></div>
+                    <div class="hobby-info">
+                        <span class="hobby-brand">HB Toys</span>
+                        <h3>HB Toys R1203/R1204 Hoonitruck</h3>
+                        <p>1:12 · 4WD · Street Drift</p>
+                        <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20HB%20Toys%20R1203/R1204%20Hoonitruck%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="hobby-card" data-cat="hb">
+                    <div class="hobby-img"><img src="images/hobby/hb-r1607-crawler.webp" alt="HB Toys R1607/08/09 Crawler" loading="lazy" width="600" height="600"></div>
+                    <div class="hobby-info">
+                        <span class="hobby-brand">HB Toys</span>
+                        <h3>HB Toys R1607/08/09 Crawler</h3>
+                        <p>1:16 · 4WD · Rock Crawler · RTR</p>
+                        <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20HB%20Toys%20R1607/08/09%20Crawler%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="hobby-card" data-cat="hb">
+                    <div class="hobby-img"><img src="images/hobby/hb-rp4308-challenger.webp" alt="HB Toys RP4308 Dodge Challenger" loading="lazy" width="600" height="600"></div>
+                    <div class="hobby-info">
+                        <span class="hobby-brand">HB Toys</span>
+                        <h3>HB Toys RP4308 Dodge Challenger</h3>
+                        <p>1:43 · 4WD · Mini Car</p>
+                        <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20HB%20Toys%20RP4308%20Dodge%20Challenger%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="hobby-card" data-cat="hb">
+                    <div class="hobby-img"><img src="images/hobby/hb-rd1201-rally-truck.webp" alt="HB Toys RD1201 Rally Truck" loading="lazy" width="600" height="600"></div>
+                    <div class="hobby-info">
+                        <span class="hobby-brand">HB Toys</span>
+                        <h3>HB Toys RD1201 Rally Truck</h3>
+                        <p>1:12 · 4WD · LED Lights · RTR</p>
+                        <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20HB%20Toys%20RD1201%20Rally%20Truck%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="hobby-card" data-cat="jjrc">
+                    <div class="hobby-img"><img src="images/hobby/jjrc-c8822-monster.webp" alt="JJRC C8822 Monster Truck" loading="lazy" width="600" height="600"></div>
+                    <div class="hobby-info">
+                        <span class="hobby-brand">JJRC</span>
+                        <h3>JJRC C8822 Monster Truck</h3>
+                        <p>1:8 · 4WD Brushless · 90 km/h</p>
+                        <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20JJRC%20C8822%20Monster%20Truck%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="hobby-card" data-cat="f1">
+                    <div class="hobby-img"><img src="images/hobby/rastar-rb18-1-18.webp" alt="Rastar Red Bull RB18 (94800)" loading="lazy" width="600" height="600"></div>
+                    <div class="hobby-info">
+                        <span class="hobby-brand">F1 Collection</span>
+                        <h3>Rastar Red Bull RB18 (94800)</h3>
+                        <p>1:18 · Official Licensed F1 Replica</p>
+                        <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20Rastar%20Red%20Bull%20RB18%20%2894800%29%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="hobby-card" data-cat="f1">
+                    <div class="hobby-img"><img src="images/hobby/rastar-rb18-1-12.webp" alt="Rastar Red Bull RB18 (94700)" loading="lazy" width="600" height="600"></div>
+                    <div class="hobby-info">
+                        <span class="hobby-brand">F1 Collection</span>
+                        <h3>Rastar Red Bull RB18 (94700)</h3>
+                        <p>1:12 · 46.8 cm · Official Licensed</p>
+                        <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20Rastar%20Red%20Bull%20RB18%20%2894700%29%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="hobby-card" data-cat="f1">
+                    <div class="hobby-img"><img src="images/hobby/jimyog-f1-redbull.webp" alt="Jimyog F1 Red Bull Style Racer" loading="lazy" width="600" height="600"></div>
+                    <div class="hobby-info">
+                        <span class="hobby-brand">F1 Collection</span>
+                        <h3>Jimyog F1 Red Bull Style Racer</h3>
+                        <p>1:10 · 15 km/h · Engine Sounds</p>
+                        <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20Jimyog%20F1%20Red%20Bull%20Style%20Racer%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="hobby-card" data-cat="f1">
+                    <div class="hobby-img"><img src="images/hobby/jimyog-f1.webp" alt="Jimyog F1 Racing Car" loading="lazy" width="600" height="600"></div>
+                    <div class="hobby-info">
+                        <span class="hobby-brand">F1 Collection</span>
+                        <h3>Jimyog F1 Racing Car</h3>
+                        <p>1:10 · 15 km/h · Engine Sounds</p>
+                        <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20Jimyog%20F1%20Racing%20Car%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="hobby-card" data-cat="construction">
+                    <div class="hobby-img"><img src="images/hobby/huina-1593-excavator.webp" alt="Huina 1593 Excavator" loading="lazy" width="600" height="600"></div>
+                    <div class="hobby-info">
+                        <span class="hobby-brand">Construction (Huina)</span>
+                        <h3>Huina 1593 Excavator</h3>
+                        <p>1:14 · Metal Alloy · 22CH</p>
+                        <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20Huina%201593%20Excavator%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="hobby-card" data-cat="construction">
+                    <div class="hobby-img"><img src="images/hobby/huina-1661-excavator.webp" alt="Huina 1661 Die-Cast Excavator" loading="lazy" width="600" height="600"></div>
+                    <div class="hobby-info">
+                        <span class="hobby-brand">Construction (Huina)</span>
+                        <h3>Huina 1661 Die-Cast Excavator</h3>
+                        <p>1:18 · 11CH · LED Lights</p>
+                        <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20Huina%201661%20Die-Cast%20Excavator%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="hobby-card" data-cat="construction">
+                    <div class="hobby-img"><img src="images/hobby/huina-1594-excavator.webp" alt="Huina 1594 Excavator (2026)" loading="lazy" width="600" height="600"></div>
+                    <div class="hobby-info">
+                        <span class="hobby-brand">Construction (Huina)</span>
+                        <h3>Huina 1594 Excavator (2026)</h3>
+                        <p>1:14 · RTR</p>
+                        <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20Huina%201594%20Excavator%20%282026%29%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="hobby-card" data-cat="construction">
+                    <div class="hobby-img"><img src="images/hobby/huina-1571-claw-excavator.webp" alt="Huina 1571 Excavator with Claw" loading="lazy" width="600" height="600"></div>
+                    <div class="hobby-info">
+                        <span class="hobby-brand">Construction (Huina)</span>
+                        <h3>Huina 1571 Excavator with Claw</h3>
+                        <p>1:14 · 21CH · RTR</p>
+                        <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20Huina%201571%20Excavator%20with%20Claw%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="hobby-card" data-cat="construction">
+                    <div class="hobby-img"><img src="images/hobby/huina-1579-backhoe.webp" alt="Huina 1579 JCB-Style Backhoe Loader" loading="lazy" width="600" height="600"></div>
+                    <div class="hobby-info">
+                        <span class="hobby-brand">Construction (Huina)</span>
+                        <h3>Huina 1579 JCB-Style Backhoe Loader</h3>
+                        <p>1:14 · 9CH</p>
+                        <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20Huina%201579%20JCB-Style%20Backhoe%20Loader%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="hobby-card" data-cat="construction">
+                    <div class="hobby-img"><img src="images/hobby/huina-1538-tipper.webp" alt="Huina 1538 Tipper Truck" loading="lazy" width="600" height="600"></div>
+                    <div class="hobby-info">
+                        <span class="hobby-brand">Construction (Huina)</span>
+                        <h3>Huina 1538 Tipper Truck</h3>
+                        <p>RC Dump Truck</p>
+                        <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20Huina%201538%20Tipper%20Truck%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="hobby-card" data-cat="construction">
+                    <div class="hobby-img"><img src="images/hobby/huina-1592-excavator.webp" alt="Huina 1592 Excavator (2026)" loading="lazy" width="600" height="600"></div>
+                    <div class="hobby-info">
+                        <span class="hobby-brand">Construction (Huina)</span>
+                        <h3>Huina 1592 Excavator (2026)</h3>
+                        <p>1:14 · RTR</p>
+                        <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20Huina%201592%20Excavator%20%282026%29%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="hobby-card" data-cat="construction">
+                    <div class="hobby-img"><img src="images/hobby/huina-1580-excavator.webp" alt="Huina 1580 All-Metal Excavator V5" loading="lazy" width="600" height="600"></div>
+                    <div class="hobby-info">
+                        <span class="hobby-brand">Construction (Huina)</span>
+                        <h3>Huina 1580 All-Metal Excavator V5</h3>
+                        <p>1:14 · All Metal · 2026 Model</p>
+                        <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20Huina%201580%20All-Metal%20Excavator%20V5%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="hobby-card" data-cat="construction">
+                    <div class="hobby-img"><img src="images/hobby/huina-1501-hauler.webp" alt="Huina 1501 Hauler Truck" loading="lazy" width="600" height="600"></div>
+                    <div class="hobby-info">
+                        <span class="hobby-brand">Construction (Huina)</span>
+                        <h3>Huina 1501 Hauler Truck</h3>
+                        <p>1:18 · Tractor Unit</p>
+                        <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20Huina%201501%20Hauler%20Truck%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="hobby-card" data-cat="construction">
+                    <div class="hobby-img"><img src="images/hobby/huina-1501-1502-trailer-set.webp" alt="Huina 1501 Truck + 1502 Trailer Set" loading="lazy" width="600" height="600"></div>
+                    <div class="hobby-info">
+                        <span class="hobby-brand">Construction (Huina)</span>
+                        <h3>Huina 1501 Truck + 1502 Trailer Set</h3>
+                        <p>1:18 · 19CH · Full Lights</p>
+                        <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20Huina%201501%20Truck%20%2B%201502%20Trailer%20Set%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="hobby-card" data-cat="drones">
+                    <div class="hobby-img"><img src="images/hobby/4d-v51-soccer-drone.webp" alt="4D-V51 Flying Soccer Ball Drone" loading="lazy" width="600" height="600"></div>
+                    <div class="hobby-info">
+                        <span class="hobby-brand">Drones &amp; More</span>
+                        <h3>4D-V51 Flying Soccer Ball Drone</h3>
+                        <p>Brushless · Protective Cage</p>
+                        <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%204D-V51%20Flying%20Soccer%20Ball%20Drone%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="hobby-card" data-cat="drones">
+                    <div class="hobby-img"><img src="images/hobby/4d-v47-ufo-drone.webp" alt="4D-V47 UFO Drone" loading="lazy" width="600" height="600"></div>
+                    <div class="hobby-info">
+                        <span class="hobby-brand">Drones &amp; More</span>
+                        <h3>4D-V47 UFO Drone</h3>
+                        <p>Lights &amp; Spray Effect</p>
+                        <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%204D-V47%20UFO%20Drone%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="hobby-card" data-cat="drones">
+                    <div class="hobby-img"><img src="images/hobby/4d-s5-stunt-boat.webp" alt="4D-S5 Stunt Boat" loading="lazy" width="600" height="600"></div>
+                    <div class="hobby-info">
+                        <span class="hobby-brand">Drones &amp; More</span>
+                        <h3>4D-S5 Stunt Boat</h3>
+                        <p>RC Boat · Stunts</p>
+                        <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%204D-S5%20Stunt%20Boat%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="hobby-card" data-cat="drones">
+                    <div class="hobby-img"><img src="images/hobby/4d-v33-drone.webp" alt="4D-V33 Brushless Drone" loading="lazy" width="600" height="600"></div>
+                    <div class="hobby-info">
+                        <span class="hobby-brand">Drones &amp; More</span>
+                        <h3>4D-V33 Brushless Drone</h3>
+                        <p>Colour-Changing Lights</p>
+                        <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%204D-V33%20Brushless%20Drone%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="hobby-card" data-cat="drones">
+                    <div class="hobby-img"><img src="images/hobby/4d-v49-magic-ball.webp" alt="4D-V49 Magic Ball Drone" loading="lazy" width="600" height="600"></div>
+                    <div class="hobby-info">
+                        <span class="hobby-brand">Drones &amp; More</span>
+                        <h3>4D-V49 Magic Ball Drone</h3>
+                        <p>Gesture Control</p>
+                        <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%204D-V49%20Magic%20Ball%20Drone%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="hobby-card" data-cat="drones">
+                    <div class="hobby-img"><img src="images/hobby/4d-v48-dino-drone.webp" alt="4D-V48 Dinosaur Drone" loading="lazy" width="600" height="600"></div>
+                    <div class="hobby-info">
+                        <span class="hobby-brand">Drones &amp; More</span>
+                        <h3>4D-V48 Dinosaur Drone</h3>
+                        <p>Obstacle Avoidance · Kids</p>
+                        <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%204D-V48%20Dinosaur%20Drone%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+            <div class="hobby-more-wrap">
+                <button type="button" class="hobby-more" aria-expanded="false" hidden></button>
+            </div>
+            <div class="products-note fade-in">
+                <p>🏎️ Visit our store to see these in action. Stock changes often – message us on WhatsApp to check availability.</p>
+            </div>
+        </div>
+    </section>
+
     <!-- Store Locations Section -->
     <section id="locations" class="locations">
         <div class="container">
             <div class="section-header fade-in">
                 <h2>Our Store Locations</h2>
-                <p>Visit us at any of our existing MyCutiepie stores in Gulbarga – big variety, great service, and unbeatable prices!</p>
+                <p>3 stores in 2 cities – Bengaluru and Kalaburagi (Gulbarga). Big variety, great service, and unbeatable prices!</p>
             </div>
             
-            <!-- Store Maps Grid -->
-            <div class="stores-maps-grid">
-                <!-- Ram Nagar Store Map -->
-                <div class="store-map-card fade-in">
+            <!-- City quick links -->
+            <div class="city-pills fade-in">
+                <a href="#city-bengaluru" class="city-pill"><strong>Bengaluru</strong><span>1 store</span></a>
+                <a href="#city-kalaburagi" class="city-pill"><strong>Kalaburagi (Gulbarga)</strong><span>2 stores</span></a>
+            </div>
+
+            <!-- Bengaluru -->
+            <div class="city-group" id="city-bengaluru">
+                <div class="city-heading fade-in">
+                    <h3>🏙️ Bengaluru</h3>
+                    <span class="city-count">1 store</span>
+                </div>
+                <div class="stores-maps-grid stores-single">
+<!-- Doddakannelli, Bengaluru Store Map -->
+                <div class="store-map-card store-featured fade-in" data-store="bengaluru">
                     <h3>
                         <span class="icon">📍</span>
-                        MyCutiepie - Ram Nagar, Kalaburagi
+                        MyCutiepie - Doddakannelli, Sarjapur Road
+                        <span class="new-badge">New Store</span>
+                    </h3>
+                    <div class="featured-body">
+                    <div class="map-container">
+                        <iframe 
+                            src="https://www.google.com/maps?q=Mycutiepie+The+kids+Factory+Vault+Sarjapur+Road+Doddakannelli+Bengaluru&output=embed" 
+                            width="100%" 
+                            height="400" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                    <div class="store-map-info">
+                        <div class="address">
+                            <span class="icon">📍</span>
+                            <span><strong>The Kids Factory Vault</strong> – 2nd Floor, above Reebok, beside Max Fashion, Sarjapur Main Road, Janatha Colony, Doddakannelli, Bengaluru, Karnataka 560035</span>
+                        </div>
+                        <div class="address">
+                            <span class="icon">🕐</span>
+                            <span><strong>Open Daily:</strong> 11:00 AM - 9:00 PM</span>
+                        </div>
+                        <div class="address store-phone">
+                            <span class="icon">📞</span>
+                            <span><strong>Call:</strong> <span class="ph"><a href="tel:+919591419997">+91 95914 19997</a> (Srinivas)</span> · <span class="ph"><a href="tel:+918951669919">+91 89516 69919</a> (Shridhar)</span></span>
+                        </div>
+                        <a href="https://maps.google.com/?cid=15991076245365911456" target="_blank" rel="noopener noreferrer" class="map-directions-btn">
+                            <span class="icon">🧭</span>
+                            Get Directions
+                        </a>
+                    </div>
+                    </div>
+                </div>
+                </div>
+            </div>
+
+            <!-- Kalaburagi -->
+            <div class="city-group" id="city-kalaburagi">
+                <div class="city-heading fade-in">
+                    <h3>🏛️ Kalaburagi (Gulbarga)</h3>
+                    <span class="city-count">2 stores</span>
+                </div>
+                <div class="stores-maps-grid">
+<!-- Ram Nagar Store Map -->
+                <div class="store-map-card fade-in" data-store="ramnagar">
+                    <h3>
+                        <span class="icon">📍</span>
+                        MyCutiepie - Ram Nagar
                     </h3>
                     <div class="map-container">
                         <iframe 
@@ -1449,6 +2307,10 @@
                             <span class="icon">🕐</span>
                             <span><strong>Open Daily:</strong> 10:00 AM - 9:30 PM</span>
                         </div>
+                        <div class="address store-phone">
+                            <span class="icon">📞</span>
+                            <span><strong>Call:</strong> <span class="ph"><a href="tel:+919591419997">+91 95914 19997</a> (Srinivas)</span> · <span class="ph"><a href="tel:+918951669919">+91 89516 69919</a> (Shridhar)</span></span>
+                        </div>
                         <a href="https://maps.app.goo.gl/CG7xBM7ttJMFKhfe9" target="_blank" rel="noopener noreferrer" class="map-directions-btn">
                             <span class="icon">🧭</span>
                             Get Directions
@@ -1456,11 +2318,11 @@
                     </div>
                 </div>
 
-                <!-- Mini Vidhan Soudha Store Map -->
-                <div class="store-map-card fade-in">
+<!-- Mini Vidhan Soudha Store Map -->
+                <div class="store-map-card fade-in" data-store="minividhansoudha">
                     <h3>
                         <span class="icon">📍</span>
-                        MyCutiepie - Mini Vidhan Soudha, Kalaburagi
+                        MyCutiepie - Mini Vidhan Soudha
                     </h3>
                     <div class="map-container">
                         <iframe 
@@ -1482,14 +2344,19 @@
                             <span class="icon">🕐</span>
                             <span><strong>Open Daily:</strong> 10:00 AM - 9:30 PM</span>
                         </div>
+                        <div class="address store-phone">
+                            <span class="icon">📞</span>
+                            <span><strong>Call:</strong> <span class="ph"><a href="tel:+919591419997">+91 95914 19997</a> (Srinivas)</span> · <span class="ph"><a href="tel:+918951669919">+91 89516 69919</a> (Shridhar)</span></span>
+                        </div>
                         <a href="https://maps.app.goo.gl/EpjLBfKj321zo7rM9" target="_blank" rel="noopener noreferrer" class="map-directions-btn">
                             <span class="icon">🧭</span>
                             Get Directions
                         </a>
                     </div>
                 </div>
+                </div>
             </div>
-            
+
             <div class="locations-cta fade-in">
                 <h3>✨ Come experience the MyCutiepie difference!</h3>
                 <p>Quality you can trust, prices you'll love!</p>
@@ -1507,14 +2374,14 @@
             <div class="franchise-content">
                 <div class="franchise-text fade-in">
                     <h3>Become a MyCutiepie Franchise Partner</h3>
-                    <p>Our two successful stores in Gulbarga have already won the hearts of thousands of parents. Now we're ready to expand across Karnataka and beyond!</p>
+                    <p>Our stores in Bengaluru and Gulbarga have already won the hearts of thousands of parents. Now we're ready to expand across Karnataka and beyond!</p>
                     
                     <div class="franchise-highlights">
                         <div class="highlight-card">
                             <div class="icon">✅</div>
                             <div>
                                 <strong>Proven Model</strong>
-                                <p>Two busy, profitable stores already running in Gulbarga</p>
+                                <p>Busy stores already running in Bengaluru and Gulbarga</p>
                             </div>
                         </div>
                         
@@ -1651,6 +2518,7 @@
                         <li><a href="#products">Kids Clothing</a></li>
                         <li><a href="#products">Footwear</a></li>
                         <li><a href="#products">Toys</a></li>
+                        <li><a href="#hobby">Hobby Grade RC</a></li>
                     </ul>
                 </div>
                 
@@ -1720,6 +2588,166 @@
                 behavior: 'smooth'
             });
         });
+
+        // Hobby Grade: filter tabs + show 2 rows, "Show all" for the rest
+        (() => {
+            const grid = document.querySelector('.hobby-grid');
+            const moreBtn = document.querySelector('.hobby-more');
+            const cards = [...document.querySelectorAll('.hobby-card')];
+            const ROWS = 2;
+            let filter = 'all';
+            let expanded = false;
+
+            const columns = () => getComputedStyle(grid).gridTemplateColumns.split(' ').length || 1;
+
+            function render() {
+                const matches = cards.filter(c => filter === 'all' || c.dataset.cat === filter);
+                const limit = expanded ? Infinity : columns() * ROWS;
+                cards.forEach(c => { c.hidden = true; });
+                matches.forEach((c, i) => { c.hidden = i >= limit; });
+                const extra = matches.length - columns() * ROWS;
+                moreBtn.hidden = extra <= 0;
+                moreBtn.textContent = expanded ? 'Show less ▲' : `Show all ${matches.length} products ▼`;
+                moreBtn.setAttribute('aria-expanded', String(expanded));
+            }
+
+            document.querySelectorAll('.hobby-tab').forEach(tab => {
+                tab.addEventListener('click', () => {
+                    filter = tab.dataset.filter;
+                    expanded = false;
+                    document.querySelectorAll('.hobby-tab').forEach(t => t.classList.toggle('active', t === tab));
+                    render();
+                });
+            });
+
+            moreBtn.addEventListener('click', () => {
+                expanded = !expanded;
+                render();
+                if (!expanded) {
+                    document.getElementById('hobby').scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+
+            let lastCols = columns();
+            window.addEventListener('resize', () => {
+                const c = columns();
+                if (c !== lastCols) { lastCols = c; render(); }
+            });
+
+            render();
+        })();
+
+        // Store location sharing: WhatsApp (bold formatting), copy + native share (plain text)
+        (() => {
+            const SITE = 'www.mycutiepiestore.com';
+            const PHONES = [
+                ['Srinivas', '+91 95914 19997'],
+                ['Shridhar', '+91 89516 69919'],
+            ];
+            const STORES = {
+                bengaluru: {
+                    title: 'Bengaluru – Doddakannelli (Sarjapur Road)',
+                    tag: 'The Kids Factory Vault · New Store ✨',
+                    address: ['2nd Floor, above Reebok, beside Max Fashion,', 'Sarjapur Main Road, Janatha Colony,', 'Doddakannelli, Bengaluru – 560035'],
+                    hours: 'Open daily, 11:00 AM – 9:00 PM',
+                },
+                ramnagar: {
+                    title: 'Kalaburagi – Ram Nagar',
+                    address: ['Shivaji Complex, near Humnabad Ring Road,', 'Ram Nagar, Kalaburagi (Gulbarga) – 585104'],
+                    hours: 'Open daily, 10:00 AM – 9:30 PM',
+                },
+                minividhansoudha: {
+                    title: 'Kalaburagi – Mini Vidhan Soudha',
+                    address: ['2nd Floor, above Bilgundi Honda Showroom,', 'near Mini Vidhan Soudha,', 'Kalaburagi (Gulbarga) – 585102'],
+                    hours: 'Open daily, 10:00 AM – 9:30 PM',
+                },
+            };
+
+            // rich = WhatsApp markdown (*bold*, _italic_); plain = for SMS, email, notes, other apps
+            function buildMessage(store, mapUrl, rich) {
+                const b = t => rich ? `*${t}*` : t;
+                const i = t => rich ? `_${t}_` : t;
+                const lines = [
+                    `🧸 ${b('MyCutiepie – Kids Factory Outlet')}`,
+                    '━━━━━━━━━━━━━━━',
+                    `🏬 ${b(store.title)}`,
+                ];
+                if (store.tag) lines.push(i(store.tag));
+                lines.push(
+                    '',
+                    `📍 ${b('Address')}`,
+                    ...store.address,
+                    '',
+                    `🕐 ${b('Timings')}`,
+                    store.hours,
+                    '',
+                    `📞 ${b('Call us')}`,
+                    ...PHONES.map(([name, num]) => `${name}: ${num}`),
+                    '',
+                    `🗺️ ${b('Directions')}`,
+                    mapUrl,
+                    '',
+                    `🌐 ${SITE}`,
+                );
+                return lines.join('\n');
+            }
+
+            async function copyText(text) {
+                try {
+                    await navigator.clipboard.writeText(text);
+                    return true;
+                } catch (e) {
+                    const ta = document.createElement('textarea');
+                    ta.value = text;
+                    ta.setAttribute('readonly', '');
+                    ta.style.cssText = 'position:fixed;opacity:0';
+                    document.body.appendChild(ta);
+                    ta.select();
+                    const ok = document.execCommand('copy');
+                    ta.remove();
+                    return ok;
+                }
+            }
+
+            document.querySelectorAll('.store-map-card[data-store]').forEach(card => {
+                const store = STORES[card.dataset.store];
+                const directions = card.querySelector('.map-directions-btn');
+                if (!store || !directions) return;
+
+                const mapUrl = directions.href;
+                const richText = buildMessage(store, mapUrl, true);
+                const plainText = buildMessage(store, mapUrl, false);
+
+                const row = document.createElement('div');
+                row.className = 'share-row';
+                row.innerHTML = `
+                    <span class="share-label">Share location:</span>
+                    <div class="share-btns">
+                        <a class="share-btn share-wa" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                        <button type="button" class="share-btn share-copy">Copy details</button>
+                        <button type="button" class="share-btn share-native" hidden>Share…</button>
+                    </div>`;
+                row.querySelector('.share-wa').href = 'https://wa.me/?text=' + encodeURIComponent(richText);
+
+                const copyBtn = row.querySelector('.share-copy');
+                copyBtn.addEventListener('click', async () => {
+                    const ok = await copyText(plainText);
+                    copyBtn.textContent = ok ? 'Copied ✓' : 'Copy failed';
+                    copyBtn.classList.toggle('copied', ok);
+                    setTimeout(() => { copyBtn.textContent = 'Copy details'; copyBtn.classList.remove('copied'); }, 2000);
+                });
+
+                const nativeBtn = row.querySelector('.share-native');
+                if (navigator.share) {
+                    nativeBtn.hidden = false;
+                    nativeBtn.addEventListener('click', () => {
+                        navigator.share({ title: `MyCutiepie – ${store.title}`, text: plainText }).catch(() => {});
+                    });
+                }
+
+                directions.insertAdjacentElement('afterend', row);
+            });
+        })();
 
         // Fade-in Animation on Scroll
         const fadeElements = document.querySelectorAll('.fade-in');
