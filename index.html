@@ -551,6 +551,7 @@
             display: grid;
             grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
             gap: 25px;
+            align-items: start;
         }
 
         .hobby-card {
@@ -648,6 +649,59 @@
             flex: 1;
         }
 
+        .hobby-specs {
+            margin-bottom: 14px;
+            border: 1px solid var(--mint);
+            border-radius: 12px;
+            font-size: 0.82rem;
+        }
+
+        .hobby-specs summary {
+            cursor: pointer;
+            list-style: none;
+            padding: 8px 12px;
+            font-weight: 600;
+            color: var(--brand-blue);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .hobby-specs summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .hobby-specs summary::after {
+            content: "+";
+            font-size: 1.1rem;
+            line-height: 1;
+            transition: var(--transition);
+        }
+
+        .hobby-specs[open] summary::after {
+            transform: rotate(45deg);
+        }
+
+        .hobby-specs dl {
+            display: grid;
+            grid-template-columns: auto 1fr;
+            gap: 5px 10px;
+            margin: 0;
+            padding: 4px 12px 12px;
+            border-top: 1px dashed var(--mint);
+        }
+
+        .hobby-specs dt {
+            color: var(--text-light);
+            white-space: nowrap;
+        }
+
+        .hobby-specs dd {
+            margin: 0;
+            color: var(--text-dark);
+            font-weight: 500;
+        }
+
         .hobby-ask {
             display: inline-block;
             text-align: center;
@@ -682,6 +736,20 @@
             .hobby-tab {
                 padding: 8px 14px;
                 font-size: 0.85rem;
+            }
+            .hobby-specs {
+                font-size: 0.72rem;
+            }
+            .hobby-specs summary {
+                padding: 6px 8px;
+            }
+            .hobby-specs dl {
+                grid-template-columns: 1fr;
+                gap: 0;
+                padding: 4px 8px 8px;
+            }
+            .hobby-specs dt {
+                margin-top: 5px;
             }
         }
 
@@ -1784,6 +1852,22 @@
                         <span class="hobby-brand">MJX Hyper Go</span>
                         <h3>MJX Hyper Go 18208</h3>
                         <p>1:18 · 4WD Brushed · 30 km/h</p>
+                        <details class="hobby-specs">
+                            <summary>View specs</summary>
+                            <dl>
+                                <dt>Scale</dt><dd>1:18</dd>
+                                <dt>Motor</dt><dd>380 brushed</dd>
+                                <dt>Drive</dt><dd>4WD</dd>
+                                <dt>Top speed</dt><dd>30 km/h</dd>
+                                <dt>Battery</dt><dd>7.4V 1500mAh Li-ion</dd>
+                                <dt>Run time</dt><dd>~10 min</dd>
+                                <dt>Charge time</dt><dd>~3 hrs</dd>
+                                <dt>Range</dt><dd>60–80 m</dd>
+                                <dt>Size</dt><dd>27.4 × 21 × 11.6 cm</dd>
+                                <dt>Weight</dt><dd>921 g</dd>
+                                <dt>Features</dt><dd>Digital servo, full proportional control</dd>
+                            </dl>
+                        </details>
                         <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20MJX%20Hyper%20Go%2018208%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
                     </div>
                 </div>
@@ -1793,6 +1877,22 @@
                         <span class="hobby-brand">MJX Hyper Go</span>
                         <h3>MJX Hyper Go 14208</h3>
                         <p>1:14 · 4WD Brushless · 41 km/h</p>
+                        <details class="hobby-specs">
+                            <summary>View specs</summary>
+                            <dl>
+                                <dt>Scale</dt><dd>1:14</dd>
+                                <dt>Motor</dt><dd>2852 4400KV brushless</dd>
+                                <dt>Drive</dt><dd>4WD</dd>
+                                <dt>Top speed</dt><dd>41 km/h</dd>
+                                <dt>Battery</dt><dd>7.4V 2000mAh Li-ion</dd>
+                                <dt>Run time</dt><dd>~14 min</dd>
+                                <dt>Charge time</dt><dd>~3 hrs</dd>
+                                <dt>Range</dt><dd>Up to 120 m</dd>
+                                <dt>Size</dt><dd>32.5 × 23.5 × 13 cm</dd>
+                                <dt>Weight</dt><dd>1.5 kg</dd>
+                                <dt>Features</dt><dd>45A ESC, 6 kg servo, aluminium heatsink</dd>
+                            </dl>
+                        </details>
                         <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20MJX%20Hyper%20Go%2014208%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
                     </div>
                 </div>
@@ -1802,6 +1902,22 @@
                         <span class="hobby-brand">MJX Hyper Go</span>
                         <h3>MJX Hyper Go 16212</h3>
                         <p>1:16 · 4WD Brushless · 45 km/h</p>
+                        <details class="hobby-specs">
+                            <summary>View specs</summary>
+                            <dl>
+                                <dt>Scale</dt><dd>1:16</dd>
+                                <dt>Motor</dt><dd>2845 4300KV brushless</dd>
+                                <dt>Drive</dt><dd>4WD</dd>
+                                <dt>Top speed</dt><dd>45 km/h</dd>
+                                <dt>Battery</dt><dd>7.4V 2000mAh</dd>
+                                <dt>Run time</dt><dd>~10 min</dd>
+                                <dt>Charge time</dt><dd>~3 hrs</dd>
+                                <dt>Range</dt><dd>60–80 m</dd>
+                                <dt>Size</dt><dd>31.6 × 22.8 × 11.8 cm</dd>
+                                <dt>Weight</dt><dd>1.09 kg</dd>
+                                <dt>Features</dt><dd>45A ESC, all-metal drivetrain, metal shocks, 3S ready</dd>
+                            </dl>
+                        </details>
                         <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20MJX%20Hyper%20Go%2016212%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
                     </div>
                 </div>
@@ -1811,6 +1927,22 @@
                         <span class="hobby-brand">MJX Hyper Go</span>
                         <h3>MJX Hyper Go 16213</h3>
                         <p>1:16 · Brushless · 45 km/h · 2 body shells</p>
+                        <details class="hobby-specs">
+                            <summary>View specs</summary>
+                            <dl>
+                                <dt>Scale</dt><dd>1:16</dd>
+                                <dt>Motor</dt><dd>2845 4300KV brushless</dd>
+                                <dt>Drive</dt><dd>4WD</dd>
+                                <dt>Top speed</dt><dd>42–45 km/h</dd>
+                                <dt>Battery</dt><dd>7.4V 2000mAh</dd>
+                                <dt>Run time</dt><dd>~10 min</dd>
+                                <dt>Charge time</dt><dd>~3 hrs</dd>
+                                <dt>Range</dt><dd>Up to 120 m</dd>
+                                <dt>Size</dt><dd>25.2 × 20.5 × 10 cm</dd>
+                                <dt>Weight</dt><dd>1.06 kg</dd>
+                                <dt>Features</dt><dd>2 interchangeable bodies, 45A ESC, metal transmission</dd>
+                            </dl>
+                        </details>
                         <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20MJX%20Hyper%20Go%2016213%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
                     </div>
                 </div>
@@ -1820,6 +1952,22 @@
                         <span class="hobby-brand">MJX Hyper Go</span>
                         <h3>MJX Hyper Go 16218 Monster Truck</h3>
                         <p>1:16 · 4WD Brushless · 45 km/h</p>
+                        <details class="hobby-specs">
+                            <summary>View specs</summary>
+                            <dl>
+                                <dt>Scale</dt><dd>1:16</dd>
+                                <dt>Motor</dt><dd>2845 4300KV brushless</dd>
+                                <dt>Drive</dt><dd>4WD</dd>
+                                <dt>Top speed</dt><dd>45 km/h</dd>
+                                <dt>Battery</dt><dd>7.4V 2000mAh</dd>
+                                <dt>Run time</dt><dd>~10 min</dd>
+                                <dt>Charge time</dt><dd>~3 hrs</dd>
+                                <dt>Range</dt><dd>60–80 m</dd>
+                                <dt>Size</dt><dd>31.6 × 22.8 × 11.8 cm</dd>
+                                <dt>Weight</dt><dd>1.09 kg</dd>
+                                <dt>Features</dt><dd>45A ESC, all-metal transmission, metal shocks</dd>
+                            </dl>
+                        </details>
                         <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20MJX%20Hyper%20Go%2016218%20Monster%20Truck%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
                     </div>
                 </div>
@@ -1829,6 +1977,22 @@
                         <span class="hobby-brand">MJX Hyper Go</span>
                         <h3>MJX Hyper Go 20208</h3>
                         <p>1:20 · 4WD Brushless · 39 km/h</p>
+                        <details class="hobby-specs">
+                            <summary>View specs</summary>
+                            <dl>
+                                <dt>Scale</dt><dd>1:20</dd>
+                                <dt>Motor</dt><dd>1806 4400KV brushless</dd>
+                                <dt>Drive</dt><dd>4WD</dd>
+                                <dt>Top speed</dt><dd>39 km/h</dd>
+                                <dt>Battery</dt><dd>7.4V 850mAh LiPo</dd>
+                                <dt>Run time</dt><dd>~15 min</dd>
+                                <dt>Charge time</dt><dd>~90 min</dd>
+                                <dt>Range</dt><dd>50 m+</dd>
+                                <dt>Size</dt><dd>22 × 18 × 10.5 cm</dd>
+                                <dt>Weight</dt><dd>553 g</dd>
+                                <dt>Features</dt><dd>35A 3-in-1 ESC, digital steering</dd>
+                            </dl>
+                        </details>
                         <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20MJX%20Hyper%20Go%2020208%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
                     </div>
                 </div>
@@ -1838,6 +2002,20 @@
                         <span class="hobby-brand">MJX Hyper Go</span>
                         <h3>MJX H12P Ford Bronco Baja 1000</h3>
                         <p>1:12 · 4WD Brushless · Short Course</p>
+                        <details class="hobby-specs">
+                            <summary>View specs</summary>
+                            <dl>
+                                <dt>Scale</dt><dd>1:12</dd>
+                                <dt>Motor</dt><dd>3650 3500KV brushless</dd>
+                                <dt>Drive</dt><dd>4WD · 4CH</dd>
+                                <dt>Top speed</dt><dd>12 km/h</dd>
+                                <dt>Battery</dt><dd>7.4V 2000mAh Li-ion</dd>
+                                <dt>Run time</dt><dd>Up to 45 min</dd>
+                                <dt>Range</dt><dd>Up to 120 m</dd>
+                                <dt>Size</dt><dd>44 × 20.5 × 18.5 cm</dd>
+                                <dt>Features</dt><dd>20 kg metal servo, LED headlights</dd>
+                            </dl>
+                        </details>
                         <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20MJX%20H12P%20Ford%20Bronco%20Baja%201000%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
                     </div>
                 </div>
@@ -1847,6 +2025,14 @@
                         <span class="hobby-brand">MJX Hyper Go</span>
                         <h3>MJX Hyper Go 43308 Toyota GR Yaris Rally1</h3>
                         <p>1:43 · Mini Rally · RTR</p>
+                        <details class="hobby-specs">
+                            <summary>View specs</summary>
+                            <dl>
+                                <dt>Scale</dt><dd>1:43</dd>
+                                <dt>Size</dt><dd>~10 cm</dd>
+                                <dt>Features</dt><dd>Ready-to-run mini rally car, rear wing, roof air intake</dd>
+                            </dl>
+                        </details>
                         <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20MJX%20Hyper%20Go%2043308%20Toyota%20GR%20Yaris%20Rally1%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
                     </div>
                 </div>
@@ -1856,6 +2042,20 @@
                         <span class="hobby-brand">MJX Hyper Go</span>
                         <h3>MJX Hyper Go 10306 Mustang GT500</h3>
                         <p>1:10 · 4WD Brushless · Rally</p>
+                        <details class="hobby-specs">
+                            <summary>View specs</summary>
+                            <dl>
+                                <dt>Scale</dt><dd>1:10</dd>
+                                <dt>Motor</dt><dd>3652 3200KV brushless</dd>
+                                <dt>Drive</dt><dd>Full-time 4WD</dd>
+                                <dt>Top speed</dt><dd>47 km/h (2S) · 70 km/h (3S)</dd>
+                                <dt>Battery</dt><dd>2S / 3S LiPo</dd>
+                                <dt>Run time</dt><dd>~15–18 min</dd>
+                                <dt>Range</dt><dd>~120 m</dd>
+                                <dt>Size</dt><dd>44 × 19 × 12.8 cm</dd>
+                                <dt>Features</dt><dd>80A ESC, 6 kg servo, LED lights</dd>
+                            </dl>
+                        </details>
                         <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20MJX%20Hyper%20Go%2010306%20Mustang%20GT500%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
                     </div>
                 </div>
@@ -1865,6 +2065,19 @@
                         <span class="hobby-brand">MJX Hyper Go</span>
                         <h3>MJX H8P Ford Bronco Baja 1000</h3>
                         <p>1:8 · 4WD Brushless · Off-Road Climber</p>
+                        <details class="hobby-specs">
+                            <summary>View specs</summary>
+                            <dl>
+                                <dt>Scale</dt><dd>1:8</dd>
+                                <dt>Motor</dt><dd>3970 2000KV sensored brushless</dd>
+                                <dt>Drive</dt><dd>4WD · 2-speed · diff locks</dd>
+                                <dt>Top speed</dt><dd>17 km/h (2S) · 25 km/h (3S)</dd>
+                                <dt>Channels</dt><dd>8CH</dd>
+                                <dt>Range</dt><dd>120 m+</dd>
+                                <dt>Size</dt><dd>69 × 26 × 29.5 cm</dd>
+                                <dt>Features</dt><dd>80A FOC ESC, 35 kg servo, app-adjustable</dd>
+                            </dl>
+                        </details>
                         <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20MJX%20H8P%20Ford%20Bronco%20Baja%201000%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
                     </div>
                 </div>
@@ -1874,6 +2087,20 @@
                         <span class="hobby-brand">MJX Hyper Go</span>
                         <h3>MJX Hyper Go 10304 Rally Drift</h3>
                         <p>1:10 · 4WD Brushless · Rally / Drift</p>
+                        <details class="hobby-specs">
+                            <summary>View specs</summary>
+                            <dl>
+                                <dt>Scale</dt><dd>1:10</dd>
+                                <dt>Motor</dt><dd>3652 3200KV brushless</dd>
+                                <dt>Drive</dt><dd>4WD</dd>
+                                <dt>Top speed</dt><dd>47 km/h (2S) · 70 km/h (3S)</dd>
+                                <dt>Battery</dt><dd>2S / 3S LiPo (sold separately)</dd>
+                                <dt>Run time</dt><dd>15–18 min</dd>
+                                <dt>Range</dt><dd>~120 m</dd>
+                                <dt>Size</dt><dd>42.8 × 19.6 × 16 cm</dd>
+                                <dt>Features</dt><dd>80A ESC, 6 kg servo, LED headlights</dd>
+                            </dl>
+                        </details>
                         <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20MJX%20Hyper%20Go%2010304%20Rally%20Drift%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
                     </div>
                 </div>
@@ -1883,6 +2110,20 @@
                         <span class="hobby-brand">MJX Hyper Go</span>
                         <h3>MJX H12Y Titanium</h3>
                         <p>1:12 · 4WD Brushless · RTR</p>
+                        <details class="hobby-specs">
+                            <summary>View specs</summary>
+                            <dl>
+                                <dt>Scale</dt><dd>1:12</dd>
+                                <dt>Motor</dt><dd>3650 3500KV brushless</dd>
+                                <dt>Drive</dt><dd>4WD · 4CH</dd>
+                                <dt>Top speed</dt><dd>12 km/h</dd>
+                                <dt>Battery</dt><dd>7.4V 2000mAh Li-ion</dd>
+                                <dt>Run time</dt><dd>Up to 45 min</dd>
+                                <dt>Range</dt><dd>120 m</dd>
+                                <dt>Size</dt><dd>39 × 20.5 × 18.5 cm</dd>
+                                <dt>Features</dt><dd>20 kg metal servo, LED lights</dd>
+                            </dl>
+                        </details>
                         <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20MJX%20H12Y%20Titanium%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
                     </div>
                 </div>
@@ -1892,6 +2133,15 @@
                         <span class="hobby-brand">MJX Hyper Go</span>
                         <h3>MJX Hyper Go 14302 Lancia</h3>
                         <p>1:14 · 4WD Brushless · Drift</p>
+                        <details class="hobby-specs">
+                            <summary>View specs</summary>
+                            <dl>
+                                <dt>Scale</dt><dd>1:14</dd>
+                                <dt>Drive</dt><dd>4WD</dd>
+                                <dt>Top speed</dt><dd>60+ km/h</dd>
+                                <dt>Features</dt><dd>All-road drift car, brushless power</dd>
+                            </dl>
+                        </details>
                         <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20MJX%20Hyper%20Go%2014302%20Lancia%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
                     </div>
                 </div>
@@ -1901,6 +2151,19 @@
                         <span class="hobby-brand">MJX Hyper Go</span>
                         <h3>MJX Hyper Go 14304 VW Polo R WRC</h3>
                         <p>1:14 · Brushless · 67 km/h</p>
+                        <details class="hobby-specs">
+                            <summary>View specs</summary>
+                            <dl>
+                                <dt>Scale</dt><dd>1:14</dd>
+                                <dt>Motor</dt><dd>2852 brushless</dd>
+                                <dt>Top speed</dt><dd>45 km/h (2S) · 67 km/h (3S)</dd>
+                                <dt>Battery</dt><dd>7.4V 2000mAh Li-ion</dd>
+                                <dt>Range</dt><dd>Up to 120 m</dd>
+                                <dt>Size</dt><dd>32 × 15.5 × 11.5 cm</dd>
+                                <dt>Weight</dt><dd>~1.25 kg</dd>
+                                <dt>Features</dt><dd>45A waterproof ESC, digital servo</dd>
+                            </dl>
+                        </details>
                         <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20MJX%20Hyper%20Go%2014304%20VW%20Polo%20R%20WRC%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
                     </div>
                 </div>
@@ -1910,6 +2173,19 @@
                         <span class="hobby-brand">MJX Hyper Go</span>
                         <h3>MJX Hyper Go 7303DC Citroën C3 WRC</h3>
                         <p>1:7 · 4WD Brushless · 70 km/h</p>
+                        <details class="hobby-specs">
+                            <summary>View specs</summary>
+                            <dl>
+                                <dt>Scale</dt><dd>1:7</dd>
+                                <dt>Motor</dt><dd>3974 2500KV sensored brushless</dd>
+                                <dt>Drive</dt><dd>Full-time 4WD · 3 metal diffs</dd>
+                                <dt>Top speed</dt><dd>60–70 km/h</dd>
+                                <dt>Battery</dt><dd>Included (RTR)</dd>
+                                <dt>Range</dt><dd>120 m+</dd>
+                                <dt>Channels</dt><dd>3CH</dd>
+                                <dt>Features</dt><dd>120A ESC, 35 kg metal servo, oil-filled shocks</dd>
+                            </dl>
+                        </details>
                         <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20MJX%20Hyper%20Go%207303DC%20Citro%C3%ABn%20C3%20WRC%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
                     </div>
                 </div>
@@ -1919,6 +2195,20 @@
                         <span class="hobby-brand">MJX Hyper Go</span>
                         <h3>MJX Hyper Go 7304 VW Polo R WRC</h3>
                         <p>1:7 · 4WD Brushless · Drift</p>
+                        <details class="hobby-specs">
+                            <summary>View specs</summary>
+                            <dl>
+                                <dt>Scale</dt><dd>1:7</dd>
+                                <dt>Motor</dt><dd>3974 2500KV sensored brushless</dd>
+                                <dt>Drive</dt><dd>4WD · 3CH</dd>
+                                <dt>Top speed</dt><dd>~60 km/h (4S)</dd>
+                                <dt>Battery</dt><dd>4S 5000mAh LiPo (sold separately)</dd>
+                                <dt>Range</dt><dd>~120 m</dd>
+                                <dt>Size</dt><dd>62 × 29 × 23.7 cm</dd>
+                                <dt>Weight</dt><dd>~4.9 kg</dd>
+                                <dt>Features</dt><dd>120A ESC, 35 kg servo, fan-cooled motor, on-road</dd>
+                            </dl>
+                        </details>
                         <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20MJX%20Hyper%20Go%207304%20VW%20Polo%20R%20WRC%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
                     </div>
                 </div>
@@ -1928,6 +2218,22 @@
                         <span class="hobby-brand">MJX Hyper Go</span>
                         <h3>MJX H18P Ford Bronco Crawler</h3>
                         <p>1:18 · 4WD · Crawler · RTR</p>
+                        <details class="hobby-specs">
+                            <summary>View specs</summary>
+                            <dl>
+                                <dt>Scale</dt><dd>1:18</dd>
+                                <dt>Motor</dt><dd>1606 4200KV brushless</dd>
+                                <dt>Drive</dt><dd>4WD</dd>
+                                <dt>Top speed</dt><dd>~6 km/h</dd>
+                                <dt>Battery</dt><dd>7.4V 500mAh</dd>
+                                <dt>Run time</dt><dd>~15 min</dd>
+                                <dt>Charge time</dt><dd>~2 hrs</dd>
+                                <dt>Range</dt><dd>~60 m</dd>
+                                <dt>Size</dt><dd>29.5 × 13.5 × 12 cm</dd>
+                                <dt>Weight</dt><dd>~594 g</dd>
+                                <dt>Features</dt><dd>Proportional control, ready to run</dd>
+                            </dl>
+                        </details>
                         <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20MJX%20H18P%20Ford%20Bronco%20Crawler%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
                     </div>
                 </div>
@@ -1937,6 +2243,21 @@
                         <span class="hobby-brand">MJX Hyper Go</span>
                         <h3>MJX H8E Pro Crawler</h3>
                         <p>1:8 · 4WD Brushless · Diff Lock · 2-Speed</p>
+                        <details class="hobby-specs">
+                            <summary>View specs</summary>
+                            <dl>
+                                <dt>Scale</dt><dd>1:8</dd>
+                                <dt>Motor</dt><dd>3970 2000KV sensored brushless</dd>
+                                <dt>Drive</dt><dd>4WD · 2-speed · diff locks</dd>
+                                <dt>Top speed</dt><dd>17 km/h (2S) · 25 km/h (3S)</dd>
+                                <dt>Battery</dt><dd>3S 5000mAh LiPo (sold separately)</dd>
+                                <dt>Channels</dt><dd>8CH</dd>
+                                <dt>Range</dt><dd>120 m+</dd>
+                                <dt>Size</dt><dd>68 × 29.8 × 25.5 cm</dd>
+                                <dt>Weight</dt><dd>~4.9 kg</dd>
+                                <dt>Features</dt><dd>Portal axles, front &amp; rear diff lock</dd>
+                            </dl>
+                        </details>
                         <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20MJX%20H8E%20Pro%20Crawler%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
                     </div>
                 </div>
@@ -1946,6 +2267,21 @@
                         <span class="hobby-brand">HB Toys</span>
                         <h3>HB Toys R1601/02/03 Bronco Style</h3>
                         <p>1:16 · 4WD · Rock Crawler</p>
+                        <details class="hobby-specs">
+                            <summary>View specs</summary>
+                            <dl>
+                                <dt>Scale</dt><dd>1:16</dd>
+                                <dt>Motor</dt><dd>280 brushed</dd>
+                                <dt>Drive</dt><dd>4WD · 4CH</dd>
+                                <dt>Top speed</dt><dd>~10 km/h</dd>
+                                <dt>Battery</dt><dd>7.4V 500mAh Li-ion</dd>
+                                <dt>Run time</dt><dd>~25 min</dd>
+                                <dt>Charge time</dt><dd>~4 hrs</dd>
+                                <dt>Range</dt><dd>Up to 35 m</dd>
+                                <dt>Size</dt><dd>31.5 × 14 × 16 cm</dd>
+                                <dt>Features</dt><dd>Cruise control, LED lights, roof light bar, metal gears</dd>
+                            </dl>
+                        </details>
                         <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20HB%20Toys%20R1601/02/03%20Bronco%20Style%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
                     </div>
                 </div>
@@ -1955,6 +2291,21 @@
                         <span class="hobby-brand">HB Toys</span>
                         <h3>HB Toys R1604/05/06 Rubicon Style</h3>
                         <p>1:16 · 4WD · Rock Crawler</p>
+                        <details class="hobby-specs">
+                            <summary>View specs</summary>
+                            <dl>
+                                <dt>Scale</dt><dd>1:16</dd>
+                                <dt>Motor</dt><dd>280 brushed</dd>
+                                <dt>Drive</dt><dd>4WD · 4CH</dd>
+                                <dt>Top speed</dt><dd>10 km/h</dd>
+                                <dt>Battery</dt><dd>7.4V 500mAh Li-ion</dd>
+                                <dt>Run time</dt><dd>~25 min</dd>
+                                <dt>Charge time</dt><dd>~4 hrs</dd>
+                                <dt>Range</dt><dd>~35 m</dd>
+                                <dt>Size</dt><dd>31.5 × 14 × 16 cm</dd>
+                                <dt>Features</dt><dd>IPX4 splash-proof, metal beam, cruise control, LEDs</dd>
+                            </dl>
+                        </details>
                         <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20HB%20Toys%20R1604/05/06%20Rubicon%20Style%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
                     </div>
                 </div>
@@ -1964,6 +2315,16 @@
                         <span class="hobby-brand">HB Toys</span>
                         <h3>HB Toys ZP1010 Rock Crawler</h3>
                         <p>1:10 · 4WD · Off-Road · RTR</p>
+                        <details class="hobby-specs">
+                            <summary>View specs</summary>
+                            <dl>
+                                <dt>Scale</dt><dd>1:10</dd>
+                                <dt>Motor</dt><dd>540</dd>
+                                <dt>Drive</dt><dd>4WD</dd>
+                                <dt>Battery</dt><dd>2 battery packs included</dd>
+                                <dt>Features</dt><dd>Metal-spring dampers, multi-link suspension, LEDs</dd>
+                            </dl>
+                        </details>
                         <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20HB%20Toys%20ZP1010%20Rock%20Crawler%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
                     </div>
                 </div>
@@ -1973,6 +2334,20 @@
                         <span class="hobby-brand">HB Toys</span>
                         <h3>HB Toys ZP1006 Off-Road Car</h3>
                         <p>1:10 · 4WD · Off-Road</p>
+                        <details class="hobby-specs">
+                            <summary>View specs</summary>
+                            <dl>
+                                <dt>Scale</dt><dd>1:10</dd>
+                                <dt>Motor</dt><dd>550 brushed</dd>
+                                <dt>Drive</dt><dd>4WD</dd>
+                                <dt>Top speed</dt><dd>40–45 km/h</dd>
+                                <dt>Battery</dt><dd>7.4V 1500mAh Li-ion</dd>
+                                <dt>Run time</dt><dd>15–20 min</dd>
+                                <dt>Charge time</dt><dd>~2.5–3 hrs</dd>
+                                <dt>Range</dt><dd>80–100 m</dd>
+                                <dt>Features</dt><dd>Oil-filled dampers, quick battery swap, splash-resistant</dd>
+                            </dl>
+                        </details>
                         <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20HB%20Toys%20ZP1006%20Off-Road%20Car%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
                     </div>
                 </div>
@@ -1982,6 +2357,21 @@
                         <span class="hobby-brand">HB Toys</span>
                         <h3>HB Toys R1203/R1204 Hoonitruck</h3>
                         <p>1:12 · 4WD · Street Drift</p>
+                        <details class="hobby-specs">
+                            <summary>View specs</summary>
+                            <dl>
+                                <dt>Scale</dt><dd>1:12</dd>
+                                <dt>Motor</dt><dd>390 brushed</dd>
+                                <dt>Drive</dt><dd>4WD · 4CH</dd>
+                                <dt>Top speed</dt><dd>30 km/h</dd>
+                                <dt>Battery</dt><dd>7.4V 1500mAh Li-ion</dd>
+                                <dt>Run time</dt><dd>~20 min</dd>
+                                <dt>Charge time</dt><dd>~3 hrs</dd>
+                                <dt>Range</dt><dd>80 m</dd>
+                                <dt>Size</dt><dd>35.5 × 16.8 × 11 cm</dd>
+                                <dt>Features</dt><dd>Built-in gyro, LED headlights, drift ready</dd>
+                            </dl>
+                        </details>
                         <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20HB%20Toys%20R1203/R1204%20Hoonitruck%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
                     </div>
                 </div>
@@ -1991,6 +2381,21 @@
                         <span class="hobby-brand">HB Toys</span>
                         <h3>HB Toys R1607/08/09 Crawler</h3>
                         <p>1:16 · 4WD · Rock Crawler · RTR</p>
+                        <details class="hobby-specs">
+                            <summary>View specs</summary>
+                            <dl>
+                                <dt>Scale</dt><dd>1:16</dd>
+                                <dt>Motor</dt><dd>280 brushed</dd>
+                                <dt>Drive</dt><dd>4WD · 4CH</dd>
+                                <dt>Top speed</dt><dd>10 km/h</dd>
+                                <dt>Battery</dt><dd>7.4V 500mAh Li-ion</dd>
+                                <dt>Run time</dt><dd>~25 min</dd>
+                                <dt>Charge time</dt><dd>~4 hrs</dd>
+                                <dt>Range</dt><dd>~35 m</dd>
+                                <dt>Size</dt><dd>31.5 × 14 × 16 cm</dd>
+                                <dt>Features</dt><dd>Metal chassis beam, independent suspension, cruise control</dd>
+                            </dl>
+                        </details>
                         <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20HB%20Toys%20R1607/08/09%20Crawler%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
                     </div>
                 </div>
@@ -2000,6 +2405,16 @@
                         <span class="hobby-brand">HB Toys</span>
                         <h3>HB Toys RP4308 Dodge Challenger</h3>
                         <p>1:43 · 4WD · Mini Car</p>
+                        <details class="hobby-specs">
+                            <summary>View specs</summary>
+                            <dl>
+                                <dt>Scale</dt><dd>1:43</dd>
+                                <dt>Drive</dt><dd>Full-time 4WD</dd>
+                                <dt>Battery</dt><dd>Rechargeable, USB Type-C</dd>
+                                <dt>Size</dt><dd>11 cm long</dd>
+                                <dt>Features</dt><dd>Gyro, proportional control, remote or app, LED lights</dd>
+                            </dl>
+                        </details>
                         <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20HB%20Toys%20RP4308%20Dodge%20Challenger%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
                     </div>
                 </div>
@@ -2009,6 +2424,18 @@
                         <span class="hobby-brand">HB Toys</span>
                         <h3>HB Toys RD1201 Rally Truck</h3>
                         <p>1:12 · 4WD · LED Lights · RTR</p>
+                        <details class="hobby-specs">
+                            <summary>View specs</summary>
+                            <dl>
+                                <dt>Scale</dt><dd>1:12</dd>
+                                <dt>Drive</dt><dd>4WD · 4CH</dd>
+                                <dt>Top speed</dt><dd>30 km/h</dd>
+                                <dt>Range</dt><dd>100 m</dd>
+                                <dt>Material</dt><dd>Metal &amp; plastic</dd>
+                                <dt>Age</dt><dd>14+</dd>
+                                <dt>Features</dt><dd>LED lights, ready to run</dd>
+                            </dl>
+                        </details>
                         <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20HB%20Toys%20RD1201%20Rally%20Truck%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
                     </div>
                 </div>
@@ -2018,6 +2445,20 @@
                         <span class="hobby-brand">JJRC</span>
                         <h3>JJRC C8822 Monster Truck</h3>
                         <p>1:8 · 4WD Brushless · 90 km/h</p>
+                        <details class="hobby-specs">
+                            <summary>View specs</summary>
+                            <dl>
+                                <dt>Scale</dt><dd>1:8</dd>
+                                <dt>Motor</dt><dd>F4274 2000KV brushless</dd>
+                                <dt>Drive</dt><dd>Full-time 4WD · 3 metal diffs</dd>
+                                <dt>Top speed</dt><dd>45 km/h (3S) · 90 km/h (6S)</dd>
+                                <dt>Battery</dt><dd>3S 5000mAh (included)</dd>
+                                <dt>Run time</dt><dd>~15 min</dd>
+                                <dt>Size</dt><dd>68 × 36.5 × 25 cm</dd>
+                                <dt>Weight</dt><dd>5.65 kg</dd>
+                                <dt>Features</dt><dd>130A ESC, 35 kg waterproof servo, alloy oil shocks, LEDs</dd>
+                            </dl>
+                        </details>
                         <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20JJRC%20C8822%20Monster%20Truck%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
                     </div>
                 </div>
@@ -2027,6 +2468,19 @@
                         <span class="hobby-brand">F1 Collection</span>
                         <h3>Rastar Red Bull RB18 (94800)</h3>
                         <p>1:18 · Official Licensed F1 Replica</p>
+                        <details class="hobby-specs">
+                            <summary>View specs</summary>
+                            <dl>
+                                <dt>Scale</dt><dd>1:18</dd>
+                                <dt>Top speed</dt><dd>8 km/h</dd>
+                                <dt>Battery</dt><dd>3 × AA (not included)</dd>
+                                <dt>Range</dt><dd>15–25 m</dd>
+                                <dt>Size</dt><dd>31.2 × 11.4 × 6.6 cm</dd>
+                                <dt>Weight</dt><dd>~500 g</dd>
+                                <dt>Material</dt><dd>ABS body, rubber tyres</dd>
+                                <dt>Features</dt><dd>Official RB18 licence, independent suspension, rear diff</dd>
+                            </dl>
+                        </details>
                         <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20Rastar%20Red%20Bull%20RB18%20%2894800%29%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
                     </div>
                 </div>
@@ -2036,6 +2490,17 @@
                         <span class="hobby-brand">F1 Collection</span>
                         <h3>Rastar Red Bull RB18 (94700)</h3>
                         <p>1:12 · 46.8 cm · Official Licensed</p>
+                        <details class="hobby-specs">
+                            <summary>View specs</summary>
+                            <dl>
+                                <dt>Scale</dt><dd>1:12</dd>
+                                <dt>Top speed</dt><dd>8 km/h</dd>
+                                <dt>Range</dt><dd>20–30 m</dd>
+                                <dt>Size</dt><dd>46.8 × 17 × 10.6 cm</dd>
+                                <dt>Material</dt><dd>ABS body</dd>
+                                <dt>Features</dt><dd>Official RB18 livery, independent suspension</dd>
+                            </dl>
+                        </details>
                         <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20Rastar%20Red%20Bull%20RB18%20%2894700%29%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
                     </div>
                 </div>
@@ -2045,6 +2510,15 @@
                         <span class="hobby-brand">F1 Collection</span>
                         <h3>Jimyog F1 Red Bull Style Racer</h3>
                         <p>1:10 · 15 km/h · Engine Sounds</p>
+                        <details class="hobby-specs">
+                            <summary>View specs</summary>
+                            <dl>
+                                <dt>Scale</dt><dd>1:10</dd>
+                                <dt>Top speed</dt><dd>15 km/h</dd>
+                                <dt>Range</dt><dd>2.4 GHz remote</dd>
+                                <dt>Features</dt><dd>Engine sound effects, smooth steering</dd>
+                            </dl>
+                        </details>
                         <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20Jimyog%20F1%20Red%20Bull%20Style%20Racer%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
                     </div>
                 </div>
@@ -2054,6 +2528,15 @@
                         <span class="hobby-brand">F1 Collection</span>
                         <h3>Jimyog F1 Racing Car</h3>
                         <p>1:10 · 15 km/h · Engine Sounds</p>
+                        <details class="hobby-specs">
+                            <summary>View specs</summary>
+                            <dl>
+                                <dt>Scale</dt><dd>1:10</dd>
+                                <dt>Top speed</dt><dd>15 km/h</dd>
+                                <dt>Range</dt><dd>2.4 GHz remote</dd>
+                                <dt>Features</dt><dd>Engine sound effects, smooth steering</dd>
+                            </dl>
+                        </details>
                         <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20Jimyog%20F1%20Racing%20Car%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
                     </div>
                 </div>
@@ -2063,6 +2546,22 @@
                         <span class="hobby-brand">Construction (Huina)</span>
                         <h3>Huina 1593 Excavator</h3>
                         <p>1:14 · Metal Alloy · 22CH</p>
+                        <details class="hobby-specs">
+                            <summary>View specs</summary>
+                            <dl>
+                                <dt>Scale</dt><dd>1:14</dd>
+                                <dt>Channels</dt><dd>22CH</dd>
+                                <dt>Battery</dt><dd>7.4V 1200mAh Li-ion</dd>
+                                <dt>Run time</dt><dd>Up to 60 min</dd>
+                                <dt>Charge time</dt><dd>~4 hrs</dd>
+                                <dt>Range</dt><dd>~30 m</dd>
+                                <dt>Size</dt><dd>56 × 34.2 × 19 cm</dd>
+                                <dt>Weight</dt><dd>~4.6 kg</dd>
+                                <dt>Material</dt><dd>Alloy + plastic</dd>
+                                <dt>Age</dt><dd>14+</dd>
+                                <dt>Features</dt><dd>Alloy arm, lights &amp; sound, demo mode</dd>
+                            </dl>
+                        </details>
                         <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20Huina%201593%20Excavator%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
                     </div>
                 </div>
@@ -2072,6 +2571,22 @@
                         <span class="hobby-brand">Construction (Huina)</span>
                         <h3>Huina 1661 Die-Cast Excavator</h3>
                         <p>1:18 · 11CH · LED Lights</p>
+                        <details class="hobby-specs">
+                            <summary>View specs</summary>
+                            <dl>
+                                <dt>Scale</dt><dd>1:18</dd>
+                                <dt>Channels</dt><dd>11CH</dd>
+                                <dt>Battery</dt><dd>3.7V 500mAh Li-ion</dd>
+                                <dt>Run time</dt><dd>20–30 min</dd>
+                                <dt>Charge time</dt><dd>2–3 hrs</dd>
+                                <dt>Range</dt><dd>~30 m</dd>
+                                <dt>Size</dt><dd>24 × 18 × 12 cm</dd>
+                                <dt>Weight</dt><dd>~500 g</dd>
+                                <dt>Material</dt><dd>Die-cast metal + plastic</dd>
+                                <dt>Age</dt><dd>5+</dd>
+                                <dt>Features</dt><dd>LED lights</dd>
+                            </dl>
+                        </details>
                         <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20Huina%201661%20Die-Cast%20Excavator%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
                     </div>
                 </div>
@@ -2081,6 +2596,20 @@
                         <span class="hobby-brand">Construction (Huina)</span>
                         <h3>Huina 1594 Excavator (2026)</h3>
                         <p>1:14 · RTR</p>
+                        <details class="hobby-specs">
+                            <summary>View specs</summary>
+                            <dl>
+                                <dt>Scale</dt><dd>1:14</dd>
+                                <dt>Channels</dt><dd>12+ CH</dd>
+                                <dt>Run time</dt><dd>~25 min</dd>
+                                <dt>Charge time</dt><dd>~4 hrs</dd>
+                                <dt>Range</dt><dd>Up to 30 m</dd>
+                                <dt>Weight</dt><dd>~7.2 kg</dd>
+                                <dt>Material</dt><dd>Metal &amp; ABS</dd>
+                                <dt>Age</dt><dd>5+</dd>
+                                <dt>Features</dt><dd>360° rotation, app control, tracked drive</dd>
+                            </dl>
+                        </details>
                         <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20Huina%201594%20Excavator%20%282026%29%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
                     </div>
                 </div>
@@ -2090,6 +2619,19 @@
                         <span class="hobby-brand">Construction (Huina)</span>
                         <h3>Huina 1571 Excavator with Claw</h3>
                         <p>1:14 · 21CH · RTR</p>
+                        <details class="hobby-specs">
+                            <summary>View specs</summary>
+                            <dl>
+                                <dt>Scale</dt><dd>1:14</dd>
+                                <dt>Channels</dt><dd>21CH</dd>
+                                <dt>Battery</dt><dd>7.4V Li-ion</dd>
+                                <dt>Run time</dt><dd>Up to 40 min</dd>
+                                <dt>Charge time</dt><dd>3–4 hrs</dd>
+                                <dt>Range</dt><dd>Up to 50 m</dd>
+                                <dt>Material</dt><dd>ABS &amp; metal</dd>
+                                <dt>Features</dt><dd>680° rotation, metal claw grabber, lights &amp; sound</dd>
+                            </dl>
+                        </details>
                         <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20Huina%201571%20Excavator%20with%20Claw%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
                     </div>
                 </div>
@@ -2099,6 +2641,20 @@
                         <span class="hobby-brand">Construction (Huina)</span>
                         <h3>Huina 1579 JCB-Style Backhoe Loader</h3>
                         <p>1:14 · 9CH</p>
+                        <details class="hobby-specs">
+                            <summary>View specs</summary>
+                            <dl>
+                                <dt>Scale</dt><dd>1:14</dd>
+                                <dt>Channels</dt><dd>9CH</dd>
+                                <dt>Battery</dt><dd>7.4V 500mAh Li-ion</dd>
+                                <dt>Run time</dt><dd>~30 min</dd>
+                                <dt>Charge time</dt><dd>~4 hrs</dd>
+                                <dt>Range</dt><dd>30–50 m</dd>
+                                <dt>Weight</dt><dd>1.4 kg</dd>
+                                <dt>Material</dt><dd>Plastic</dd>
+                                <dt>Features</dt><dd>Loader + backhoe, sounds, demo mode</dd>
+                            </dl>
+                        </details>
                         <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20Huina%201579%20JCB-Style%20Backhoe%20Loader%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
                     </div>
                 </div>
@@ -2108,6 +2664,18 @@
                         <span class="hobby-brand">Construction (Huina)</span>
                         <h3>Huina 1538 Tipper Truck</h3>
                         <p>RC Dump Truck</p>
+                        <details class="hobby-specs">
+                            <summary>View specs</summary>
+                            <dl>
+                                <dt>Scale</dt><dd>1:14</dd>
+                                <dt>Battery</dt><dd>7.4V 1200mAh LiPo</dd>
+                                <dt>Run time</dt><dd>~20 min</dd>
+                                <dt>Charge time</dt><dd>~3 hrs</dd>
+                                <dt>Range</dt><dd>2.4 GHz remote</dd>
+                                <dt>Material</dt><dd>Alloy body</dd>
+                                <dt>Features</dt><dd>Large tipper bed, grabber &amp; hook attachments</dd>
+                            </dl>
+                        </details>
                         <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20Huina%201538%20Tipper%20Truck%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
                     </div>
                 </div>
@@ -2117,6 +2685,19 @@
                         <span class="hobby-brand">Construction (Huina)</span>
                         <h3>Huina 1592 Excavator (2026)</h3>
                         <p>1:14 · RTR</p>
+                        <details class="hobby-specs">
+                            <summary>View specs</summary>
+                            <dl>
+                                <dt>Scale</dt><dd>1:14</dd>
+                                <dt>Channels</dt><dd>22CH</dd>
+                                <dt>Battery</dt><dd>7.2V 1200mAh</dd>
+                                <dt>Run time</dt><dd>~30 min</dd>
+                                <dt>Charge time</dt><dd>~2 hrs</dd>
+                                <dt>Range</dt><dd>30–50 m</dd>
+                                <dt>Material</dt><dd>Metal alloy + plastic</dd>
+                                <dt>Features</dt><dd>680° rotation, metal bucket, lights &amp; sound</dd>
+                            </dl>
+                        </details>
                         <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20Huina%201592%20Excavator%20%282026%29%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
                     </div>
                 </div>
@@ -2126,6 +2707,18 @@
                         <span class="hobby-brand">Construction (Huina)</span>
                         <h3>Huina 1580 All-Metal Excavator V5</h3>
                         <p>1:14 · All Metal · 2026 Model</p>
+                        <details class="hobby-specs">
+                            <summary>View specs</summary>
+                            <dl>
+                                <dt>Scale</dt><dd>1:14</dd>
+                                <dt>Battery</dt><dd>7.4V 2000mAh Li-ion</dd>
+                                <dt>Run time</dt><dd>45+ min</dd>
+                                <dt>Charge time</dt><dd>~4 hrs</dd>
+                                <dt>Material</dt><dd>Full zinc alloy</dd>
+                                <dt>Age</dt><dd>14+</dd>
+                                <dt>Features</dt><dd>360° cabin, hammer attachment, lights &amp; sound, carry case</dd>
+                            </dl>
+                        </details>
                         <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20Huina%201580%20All-Metal%20Excavator%20V5%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
                     </div>
                 </div>
@@ -2135,6 +2728,18 @@
                         <span class="hobby-brand">Construction (Huina)</span>
                         <h3>Huina 1501 Hauler Truck</h3>
                         <p>1:18 · Tractor Unit</p>
+                        <details class="hobby-specs">
+                            <summary>View specs</summary>
+                            <dl>
+                                <dt>Scale</dt><dd>1:18</dd>
+                                <dt>Channels</dt><dd>19CH</dd>
+                                <dt>Range</dt><dd>~25 m</dd>
+                                <dt>Size</dt><dd>39.2 × 16.6 × 24.4 cm</dd>
+                                <dt>Weight</dt><dd>~1.6 kg</dd>
+                                <dt>Age</dt><dd>14+</dd>
+                                <dt>Features</dt><dd>Scania 770S styling, 4 light modes, sound effects</dd>
+                            </dl>
+                        </details>
                         <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20Huina%201501%20Hauler%20Truck%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
                     </div>
                 </div>
@@ -2144,6 +2749,19 @@
                         <span class="hobby-brand">Construction (Huina)</span>
                         <h3>Huina 1501 Truck + 1502 Trailer Set</h3>
                         <p>1:18 · 19CH · Full Lights</p>
+                        <details class="hobby-specs">
+                            <summary>View specs</summary>
+                            <dl>
+                                <dt>Scale</dt><dd>1:18</dd>
+                                <dt>Channels</dt><dd>19CH</dd>
+                                <dt>Battery</dt><dd>7.4V 1200mAh Li-ion</dd>
+                                <dt>Run time</dt><dd>Up to 50 min</dd>
+                                <dt>Charge time</dt><dd>~4 hrs</dd>
+                                <dt>Range</dt><dd>~25 m</dd>
+                                <dt>Material</dt><dd>ABS &amp; metal</dd>
+                                <dt>Features</dt><dd>Electric tailboard, servo legs, full lights</dd>
+                            </dl>
+                        </details>
                         <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%20Huina%201501%20Truck%20%2B%201502%20Trailer%20Set%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
                     </div>
                 </div>
@@ -2153,6 +2771,15 @@
                         <span class="hobby-brand">Drones &amp; More</span>
                         <h3>4D-V51 Flying Soccer Ball Drone</h3>
                         <p>Brushless · Protective Cage</p>
+                        <details class="hobby-specs">
+                            <summary>View specs</summary>
+                            <dl>
+                                <dt>Motor</dt><dd>Brushless</dd>
+                                <dt>Battery</dt><dd>1300mAh, swappable</dd>
+                                <dt>Flight time</dt><dd>Up to 12 min</dd>
+                                <dt>Features</dt><dd>Protective cage, auto flip-recovery (turtle mode)</dd>
+                            </dl>
+                        </details>
                         <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%204D-V51%20Flying%20Soccer%20Ball%20Drone%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
                     </div>
                 </div>
@@ -2162,6 +2789,13 @@
                         <span class="hobby-brand">Drones &amp; More</span>
                         <h3>4D-V47 UFO Drone</h3>
                         <p>Lights &amp; Spray Effect</p>
+                        <details class="hobby-specs">
+                            <summary>View specs</summary>
+                            <dl>
+                                <dt>Battery</dt><dd>Modular, swappable</dd>
+                                <dt>Features</dt><dd>Spray &amp; LED effect, throw-to-launch, optical-flow hover</dd>
+                            </dl>
+                        </details>
                         <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%204D-V47%20UFO%20Drone%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
                     </div>
                 </div>
@@ -2171,6 +2805,13 @@
                         <span class="hobby-brand">Drones &amp; More</span>
                         <h3>4D-S5 Stunt Boat</h3>
                         <p>RC Boat · Stunts</p>
+                        <details class="hobby-specs">
+                            <summary>View specs</summary>
+                            <dl>
+                                <dt>Range</dt><dd>2.4 GHz remote</dd>
+                                <dt>Features</dt><dd>Twin propellers, trick rolls, self-righting</dd>
+                            </dl>
+                        </details>
                         <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%204D-S5%20Stunt%20Boat%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
                     </div>
                 </div>
@@ -2180,6 +2821,14 @@
                         <span class="hobby-brand">Drones &amp; More</span>
                         <h3>4D-V33 Brushless Drone</h3>
                         <p>Colour-Changing Lights</p>
+                        <details class="hobby-specs">
+                            <summary>View specs</summary>
+                            <dl>
+                                <dt>Motor</dt><dd>Brushless (Pro)</dd>
+                                <dt>Flight time</dt><dd>Up to 20 min (2 batteries)</dd>
+                                <dt>Features</dt><dd>Colour LEDs, altitude hold, 3D flips, headless mode</dd>
+                            </dl>
+                        </details>
                         <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%204D-V33%20Brushless%20Drone%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
                     </div>
                 </div>
@@ -2189,6 +2838,13 @@
                         <span class="hobby-brand">Drones &amp; More</span>
                         <h3>4D-V49 Magic Ball Drone</h3>
                         <p>Gesture Control</p>
+                        <details class="hobby-specs">
+                            <summary>View specs</summary>
+                            <dl>
+                                <dt>Battery</dt><dd>Modular, swappable</dd>
+                                <dt>Features</dt><dd>Gesture or remote control, cage, obstacle avoidance, LEDs</dd>
+                            </dl>
+                        </details>
                         <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%204D-V49%20Magic%20Ball%20Drone%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
                     </div>
                 </div>
@@ -2198,6 +2854,12 @@
                         <span class="hobby-brand">Drones &amp; More</span>
                         <h3>4D-V48 Dinosaur Drone</h3>
                         <p>Obstacle Avoidance · Kids</p>
+                        <details class="hobby-specs">
+                            <summary>View specs</summary>
+                            <dl>
+                                <dt>Features</dt><dd>Obstacle avoidance, tilt-to-steer remote, altitude hold, LEDs</dd>
+                            </dl>
+                        </details>
                         <a class="hobby-ask" href="https://wa.me/918951669919?text=Hi%2C%20is%20the%204D-V48%20Dinosaur%20Drone%20available%20at%20MyCutiepie%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
                     </div>
                 </div>
